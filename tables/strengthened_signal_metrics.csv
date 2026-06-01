@@ -1,0 +1,4 @@
+signal,n_obs,n_months_ic,rank_ic_mean,rank_ic_t,fmb_slope,fmb_t,expected_sign
+fragility_hhi,804891,236,-0.03171413187706639,-6.072943446145741,,,negative
+fragility_hhi_wall,971530,239,-0.02121144498557844,-5.5913493921335204,,,negative
+fragility_liquidity_adjusted,971530,239,-0.021198621635458357,-5.693637006749458,,,negative

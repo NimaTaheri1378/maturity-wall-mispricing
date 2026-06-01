@@ -1,0 +1,17 @@
+site_name: maturity-wall-mispricing
+site_description: Refinancing pressure, debt maturity walls, and U.S. equity returns.
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Results: results.md
+  - Figures: figures.md
+  - Demo Deck: demo_deck.md
+  - Interview Checklist: interview_checklist.md
+  - Reproducibility: reproducibility.md
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true

@@ -1,0 +1,5 @@
+check,available,violations,n_checked,passed
+compustat_six_month_availability,True,0,939573,True
+debt_stack_filing_plus_one_month,True,0,804891,True
+ccm_link_start,True,0,971530,True
+crsp_ciz_2025_present,True,0,42283,True

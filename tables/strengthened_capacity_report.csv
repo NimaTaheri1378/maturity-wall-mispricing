@@ -1,0 +1,11 @@
+variant,signal,regime,sector_neutral,ex_microcap,avg_turnover,active_months,n_months,avg_n_names,median_capacity_5pct_adv_millions
+fragility_hhi,fragility_hhi,always,False,False,0.0895976436790813,239,239,491.0041841004184,12655.200186000002
+fragility_hhi_tightening,fragility_hhi,financing_tightening_regime,False,False,0.05277608294207303,166,239,486.4578313253012,17326.1346004
+fragility_hhi_wall,fragility_hhi_wall,always,False,False,0.12371838091091274,239,239,812.6903765690377,3249.6259689270005
+fragility_hhi_wall_tightening,fragility_hhi_wall,financing_tightening_regime,False,False,0.09520758317613193,166,239,802.1927710843373,3373.0937308237503
+fragility_liquidity_adjusted,fragility_liquidity_adjusted,always,False,False,0.17305723883822233,239,239,813.1004184100418,3284.9164052145
+fragility_liquidity_adjusted_tightening,fragility_liquidity_adjusted,financing_tightening_regime,False,False,0.1269603272431088,166,239,802.0783132530121,3317.0685245904997
+fragility_hhi_ex_microcap,fragility_hhi,always,False,True,0.11078772325035033,239,239,550.0585774058577,7010.768054633
+fragility_hhi_sector_neutral,fragility_hhi,always,True,False,0.13972489286219802,239,239,1386.9037656903765,11132.569022882
+fragility_hhi_wall_ex_microcap,fragility_hhi_wall,always,False,True,0.12874798482050134,239,239,649.7782426778243,4936.892663400001
+fragility_hhi_wall_sector_neutral,fragility_hhi_wall,always,True,False,0.14895756619105838,239,239,1605.6401673640166,10624.37218881

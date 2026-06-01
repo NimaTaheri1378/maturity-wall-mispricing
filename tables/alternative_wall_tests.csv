@@ -1,0 +1,7 @@
+signal,mean_slope,t_stat,n_months
+refi_pressure,,,0
+maturity_wall_24m,,,0
+wall_12m_by_debt,,,0
+wall_24m_by_assets,,,0
+wall_24m_by_mktcap,,,0
+wall_36m_by_debt,,,0

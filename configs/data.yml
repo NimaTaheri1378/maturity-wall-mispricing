@@ -1,0 +1,20 @@
+project:
+  start_date: "2006-01-01"
+  end_date: "2025-12-31"
+  holdout_start: "2026-01-01"
+  activation_lag_months: 1
+wrds:
+  max_schema_connections: 1
+  max_full_connections: 4
+  stop_on_auth_failure: true
+candidate_schemas:
+  debt_stack: ["ciq_capstrct"]
+  dealscan: ["tr_dealscan"]
+  sdc_new_issues: ["tr_sdc_ni"]
+  crsp_stock: ["crsp_a_stock", "crsp"]
+  compustat: ["comp_na_daily_all", "comp"]
+  ccm: ["crsp_a_ccm", "crsp"]
+  factors: ["ff_all", "ff"]
+  macro: ["frb_all", "frb"]
+  ibes: ["tr_ibes", "ibes"]
+

@@ -1,0 +1,17 @@
+splits:
+  train_end: "2016-12-31"
+  validation_end: "2020-12-31"
+  test_end: "2025-12-31"
+  holdout_start: "2026-01-01"
+lightgbm:
+  objective: "regression"
+  metric: "rmse"
+  device_preference: "gpu"
+  n_trials_smoke: 5
+  n_trials_full: 80
+sequence_model:
+  enabled: true
+  max_epochs_smoke: 2
+  max_epochs_full: 40
+  batch_size: 2048
+

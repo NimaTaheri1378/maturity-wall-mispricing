@@ -1,0 +1,12 @@
+role,table,rows,n_columns,error
+debt_stack,ciq_capstrct.wrds_debt,1000,52,
+dealscan,tr_dealscan.dealscan,1000,203,
+sdc_new_issues,tr_sdc_ni.wrds_ni_details,1000,152,
+crsp_monthly,crsp.msf,1000,21,
+crsp_daily,crsp.dsf,1000,20,
+crsp_names,crsp.stocknames,1000,16,
+comp_funda,comp.funda,1000,949,
+ccm_link,crsp.ccmxpf_linktable,1000,9,
+factors,ff.fivefactors_daily,1000,8,
+macro,frb.rates_daily,1000,83,
+ibes,ibes.nstatsum_epsint,1000,26,

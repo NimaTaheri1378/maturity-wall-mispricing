@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite it as below."
+title: "Maturity Wall Mispricing: Refinancing Pressure and the Cross-Section of U.S. Equity Returns"
+authors:
+  - family-names: "Taheri Hosseinkhani"
+    given-names: "Nima"
+version: 0.1.0
+date-released: 2026-06-01
+repository-code: "https://github.com/REPLACE_WITH_OWNER/maturity-wall-mispricing"
+license: MIT
+abstract: "A reproducible empirical finance pipeline for testing whether public debt maturity walls and refinancing pressure predict U.S. equity returns."

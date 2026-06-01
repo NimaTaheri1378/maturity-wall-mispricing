@@ -1,0 +1,11 @@
+portfolio:
+  rebalance: "monthly"
+  long_quantile: 0.9
+  short_quantile: 0.1
+  max_position_weight: 0.02
+costs:
+  baseline_bps: 10
+  amihud_multiplier: 1.0
+risk_models:
+  factors: ["mktrf", "smb", "hml", "rmw", "cma", "umd"]
+

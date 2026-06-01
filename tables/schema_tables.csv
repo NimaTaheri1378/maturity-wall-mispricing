@@ -1,0 +1,1511 @@
+table_schema,table_name,table_type
+ciq_capstrct,ciqcapstdtasrptdclasstype,BASE TABLE
+ciq_capstrct,ciqcapstdtclasstype,BASE TABLE
+ciq_capstrct,ciqcapstdtcompntasrptddata,BASE TABLE
+ciq_capstrct,ciqcapstdtcomponent,BASE TABLE
+ciq_capstrct,ciqcapstdtconvertibletype,BASE TABLE
+ciq_capstrct,ciqcapstdtcumulativetype,BASE TABLE
+ciq_capstrct,ciqcapstdtdescription,BASE TABLE
+ciq_capstrct,ciqcapstdtintbenchmarktype,BASE TABLE
+ciq_capstrct,ciqcapstdtinterestrate,BASE TABLE
+ciq_capstrct,ciqcapstdtintratetype,BASE TABLE
+ciq_capstrct,ciqcapstdtleveltype,BASE TABLE
+ciq_capstrct,ciqcapstdtnonrecoursetype,BASE TABLE
+ciq_capstrct,ciqcapstdtparticipatingtype,BASE TABLE
+ciq_capstrct,ciqcapstdtredeemabletype,BASE TABLE
+ciq_capstrct,ciqcapstdtsecuredtype,BASE TABLE
+ciq_capstrct,ciqcapstdtsubtype,BASE TABLE
+ciq_capstrct,ciqcapstdttype,BASE TABLE
+ciq_capstrct,ciqcapsteqauthrzdsharestype,BASE TABLE
+ciq_capstrct,ciqcapsteqcomponent,BASE TABLE
+ciq_capstrct,ciqcapsteqcomponentdata,BASE TABLE
+ciq_capstrct,ciqcapsteqconvertibletype,BASE TABLE
+ciq_capstrct,ciqcapsteqsubtype,BASE TABLE
+ciq_capstrct,ciqcapsteqtype,BASE TABLE
+ciq_capstrct,ciqcapsteqvotingrightstype,BASE TABLE
+ciq_capstrct,ciqdataitem,BASE TABLE
+ciq_capstrct,ciqdataitemgroup,BASE TABLE
+ciq_capstrct,ciqdataitemgrouptodataitem,BASE TABLE
+ciq_capstrct,ciqfinancialdataset,BASE TABLE
+ciq_capstrct,ciqfincollection,BASE TABLE
+ciq_capstrct,ciqfindatacollectiontype,BASE TABLE
+ciq_capstrct,ciqfininstance,BASE TABLE
+ciq_capstrct,ciqfininstancedate,BASE TABLE
+ciq_capstrct,ciqfininstancetocollection,BASE TABLE
+ciq_capstrct,ciqfininstancetocollecttype,BASE TABLE
+ciq_capstrct,ciqfininstancetype,BASE TABLE
+ciq_capstrct,ciqfinperiod,BASE TABLE
+ciq_capstrct,ciqfinstatementrestatetype,BASE TABLE
+ciq_capstrct,ciqfinunittype,BASE TABLE
+ciq_capstrct,vw_fincollectiondata,BASE TABLE
+ciq_capstrct,vw_summary_fincollectiondata,BASE TABLE
+ciq_capstrct,wrds_debt,BASE TABLE
+ciq_capstrct,wrds_equity,BASE TABLE
+ciq_capstrct,wrds_summary,BASE TABLE
+comp,aco_amda,VIEW
+comp,aco_imda,VIEW
+comp,aco_indfnta,VIEW
+comp,aco_indfntq,VIEW
+comp,aco_indfntytd,VIEW
+comp,aco_indsta,VIEW
+comp,aco_indstq,VIEW
+comp,aco_indstytd,VIEW
+comp,aco_notesa,VIEW
+comp,aco_notesq,VIEW
+comp,aco_notessa,VIEW
+comp,aco_notesytd,VIEW
+comp,aco_pnfnda,VIEW
+comp,aco_pnfndq,VIEW
+comp,aco_pnfndytd,VIEW
+comp,aco_pnfnta,VIEW
+comp,aco_pnfntq,VIEW
+comp,aco_pnfntytd,VIEW
+comp,aco_transa,VIEW
+comp,aco_transq,VIEW
+comp,aco_transsa,VIEW
+comp,aco_transytd,VIEW
+comp,adsprate,VIEW
+comp,asec_amda,VIEW
+comp,asec_imda,VIEW
+comp,asec_notesa,VIEW
+comp,asec_notesq,VIEW
+comp,asec_transa,VIEW
+comp,asec_transq,VIEW
+comp,bank_aacctchg,VIEW
+comp,bank_adesind,VIEW
+comp,bank_afnd1,VIEW
+comp,bank_afnd2,VIEW
+comp,bank_afnddc1,VIEW
+comp,bank_afnddc2,VIEW
+comp,bank_afntind,VIEW
+comp,bank_funda,VIEW
+comp,bank_funda_fncd,VIEW
+comp,bank_fundq,VIEW
+comp,bank_fundq_fncd,VIEW
+comp,bank_iacctchg,VIEW
+comp,bank_idesind,VIEW
+comp,bank_ifndq,VIEW
+comp,bank_ifndytd,VIEW
+comp,bank_ifntq,VIEW
+comp,bank_ifntytd,VIEW
+comp,bank_names,VIEW
+comp,bank_namesq,VIEW
+comp,chars,VIEW
+comp,co_aacctchg,VIEW
+comp,co_aaudit,VIEW
+comp,co_acthist,VIEW
+comp,co_adesind,VIEW
+comp,co_adjfact,VIEW
+comp,co_afnd1,VIEW
+comp,co_afnd2,VIEW
+comp,co_afnddc1,VIEW
+comp,co_afnddc2,VIEW
+comp,co_afntind1,VIEW
+comp,co_afntind2,VIEW
+comp,co_ainvval,VIEW
+comp,co_amkt,VIEW
+comp,co_busdescl,VIEW
+comp,co_cotype,VIEW
+comp,co_filedate,VIEW
+comp,co_fortune,VIEW
+comp,co_hgic,VIEW
+comp,co_iacctchg,VIEW
+comp,co_iaudit,VIEW
+comp,co_idesind,VIEW
+comp,co_ifndq,VIEW
+comp,co_ifndsa,VIEW
+comp,co_ifndytd,VIEW
+comp,co_ifntq,VIEW
+comp,co_ifntsa,VIEW
+comp,co_ifntytd,VIEW
+comp,co_imkt,VIEW
+comp,co_industry,VIEW
+comp,co_ipcd,VIEW
+comp,co_mthly,VIEW
+comp,co_offtitl,VIEW
+comp,company,VIEW
+comp,currency,VIEW
+comp,dd_group,VIEW
+comp,dd_group_xref,VIEW
+comp,dd_item,VIEW
+comp,dd_package,VIEW
+comp,ecind_desc,VIEW
+comp,ecind_mth,VIEW
+comp,exrt_dly,VIEW
+comp,exrt_mth,VIEW
+comp,filings,VIEW
+comp,funda,VIEW
+comp,funda_fncd,VIEW
+comp,fundq,VIEW
+comp,fundq_fncd,VIEW
+comp,g_chars,VIEW
+comp,g_co_aaudit,VIEW
+comp,g_co_adesind,VIEW
+comp,g_co_afnd1,VIEW
+comp,g_co_afnd2,VIEW
+comp,g_co_afnddc1,VIEW
+comp,g_co_afnddc2,VIEW
+comp,g_co_afntind1,VIEW
+comp,g_co_afntind2,VIEW
+comp,g_co_ainvval,VIEW
+comp,g_co_gsuppl,VIEW
+comp,g_co_hgic,VIEW
+comp,g_co_iaudit,VIEW
+comp,g_co_idesind,VIEW
+comp,g_co_ifndq,VIEW
+comp,g_co_ifndsa,VIEW
+comp,g_co_ifndytd,VIEW
+comp,g_co_ifntq,VIEW
+comp,g_co_ifntsa,VIEW
+comp,g_co_ifntytd,VIEW
+comp,g_co_industry,VIEW
+comp,g_co_ipcd,VIEW
+comp,g_co_offtitl,VIEW
+comp,g_company,VIEW
+comp,g_currency,VIEW
+comp,g_ecind_desc,VIEW
+comp,g_ecind_mth,VIEW
+comp,g_exrt_dly,VIEW
+comp,g_exrt_mth,VIEW
+comp,g_funda,VIEW
+comp,g_funda_fncd,VIEW
+comp,g_fundq,VIEW
+comp,g_fundq_fncd,VIEW
+comp,g_idx_daily,VIEW
+comp,g_idx_index,VIEW
+comp,g_idx_mth,VIEW
+comp,g_idxcst_his,VIEW
+comp,g_indexcst_his,VIEW
+comp,g_names,VIEW
+comp,g_names_ix,VIEW
+comp,g_names_ix_cst,VIEW
+comp,g_namesq,VIEW
+comp,g_sec_adesind,VIEW
+comp,g_sec_adjfact,VIEW
+comp,g_sec_afnd,VIEW
+comp,g_sec_afnddc,VIEW
+comp,g_sec_afnt,VIEW
+comp,g_sec_divid,VIEW
+comp,g_sec_dprc,VIEW
+comp,g_sec_dtrt,VIEW
+comp,g_sec_gmdivfn,VIEW
+comp,g_sec_gmth,VIEW
+comp,g_sec_gmthdiv,VIEW
+comp,g_sec_gmthprc,VIEW
+comp,g_sec_history,VIEW
+comp,g_sec_idesind,VIEW
+comp,g_sec_ifnd,VIEW
+comp,g_sec_ifnt,VIEW
+comp,g_sec_split,VIEW
+comp,g_secd,VIEW
+comp,g_secm,VIEW
+comp,g_secnamesd,VIEW
+comp,g_security,VIEW
+comp,g_sedolgvkey,VIEW
+comp,g_tmptable_pkg6775_tbl5551,VIEW
+comp,gsecnamesm,VIEW
+comp,idx_ann,VIEW
+comp,idx_anndes,VIEW
+comp,idx_daily,VIEW
+comp,idx_index,VIEW
+comp,idx_mth,VIEW
+comp,idx_qrt,VIEW
+comp,idx_qrtdes,VIEW
+comp,idxcst_his,VIEW
+comp,indexcst_his,VIEW
+comp,io_qaggregate,VIEW
+comp,io_qbuysell,VIEW
+comp,io_qchanges,VIEW
+comp,io_qfloatadj,VIEW
+comp,io_qholders,VIEW
+comp,it_mbuysell,VIEW
+comp,it_msummary,VIEW
+comp,it_r_rltn,VIEW
+comp,names,VIEW
+comp,names_aco_indsta,VIEW
+comp,names_aco_indstq,VIEW
+comp,names_aco_pnfnda,VIEW
+comp,names_aco_pnfndq,VIEW
+comp,names_adsprate,VIEW
+comp,names_ix,VIEW
+comp,names_ix_cst,VIEW
+comp,names_seg,VIEW
+comp,namesd,VIEW
+comp,namesm,VIEW
+comp,namesq,VIEW
+comp,r_accstd,VIEW
+comp,r_acqmeth,VIEW
+comp,r_auditors,VIEW
+comp,r_auopic,VIEW
+comp,r_balpres,VIEW
+comp,r_cf_formt,VIEW
+comp,r_co_status,VIEW
+comp,r_coindpre,VIEW
+comp,r_compstat,VIEW
+comp,r_consol,VIEW
+comp,r_country,VIEW
+comp,r_cstclscd,VIEW
+comp,r_datacode,VIEW
+comp,r_datafmt,VIEW
+comp,r_divtaxmarker,VIEW
+comp,r_docsrce,VIEW
+comp,r_ex_codes,VIEW
+comp,r_exchgtier,VIEW
+comp,r_exrt_typ,VIEW
+comp,r_fndfntcd,VIEW
+comp,r_footnts,VIEW
+comp,r_foricd,VIEW
+comp,r_giccd,VIEW
+comp,r_hcalendr,VIEW
+comp,r_idxclscd,VIEW
+comp,r_inactvcd,VIEW
+comp,r_incstats,VIEW
+comp,r_indfmt,VIEW
+comp,r_indsec,VIEW
+comp,r_invval,VIEW
+comp,r_issuetyp,VIEW
+comp,r_majidxcl,VIEW
+comp,r_mic_codes,VIEW
+comp,r_naiccd,VIEW
+comp,r_notetype,VIEW
+comp,r_ntsubtype,VIEW
+comp,r_offcrso,VIEW
+comp,r_ogmethod,VIEW
+comp,r_opinions,VIEW
+comp,r_prc_stat,VIEW
+comp,r_qsrcdoc,VIEW
+comp,r_sec_stat,VIEW
+comp,r_secannfn,VIEW
+comp,r_sectors,VIEW
+comp,r_siccd,VIEW
+comp,r_spiicd,VIEW
+comp,r_spmicd,VIEW
+comp,r_statalrt,VIEW
+comp,r_states,VIEW
+comp,r_stko,VIEW
+comp,r_titles,VIEW
+comp,r_updates,VIEW
+comp,sec_adesind,VIEW
+comp,sec_adjfact,VIEW
+comp,sec_afnd,VIEW
+comp,sec_afnddc,VIEW
+comp,sec_afnt,VIEW
+comp,sec_divid,VIEW
+comp,sec_dprc,VIEW
+comp,sec_dtrt,VIEW
+comp,sec_history,VIEW
+comp,sec_idcurrent,VIEW
+comp,sec_idesind,VIEW
+comp,sec_idhist,VIEW
+comp,sec_ifnd,VIEW
+comp,sec_ifnt,VIEW
+comp,sec_mdivfn,VIEW
+comp,sec_mshare,VIEW
+comp,sec_msptfn,VIEW
+comp,sec_mth,VIEW
+comp,sec_mthdiv,VIEW
+comp,sec_mthprc,VIEW
+comp,sec_mthspt,VIEW
+comp,sec_mthtrt,VIEW
+comp,sec_shortint,VIEW
+comp,sec_shortint_legacy,VIEW
+comp,sec_spind,VIEW
+comp,sec_split,VIEW
+comp,secd,VIEW
+comp,secm,VIEW
+comp,security,VIEW
+comp,sedolgvkey,VIEW
+comp,seg_ann,VIEW
+comp,seg_annfund,VIEW
+comp,seg_customer,VIEW
+comp,seg_geo,VIEW
+comp,seg_naics,VIEW
+comp,seg_product,VIEW
+comp,seg_type,VIEW
+comp,spidx_cst,VIEW
+comp,spind,VIEW
+comp,spind_dly,VIEW
+comp,spind_mth,VIEW
+comp,wrds_g_exrate,VIEW
+comp,wrds_idx_cst_current,VIEW
+comp,wrds_ratios,VIEW
+comp,wrds_seg_customer,VIEW
+comp,wrds_seg_geo,VIEW
+comp,wrds_seg_product,VIEW
+comp,wrds_segmerged,VIEW
+comp,xfl_column,VIEW
+comp,xfl_table,VIEW
+comp_na_daily_all,aco_amda,BASE TABLE
+comp_na_daily_all,aco_imda,BASE TABLE
+comp_na_daily_all,aco_indfnta,BASE TABLE
+comp_na_daily_all,aco_indfntq,BASE TABLE
+comp_na_daily_all,aco_indfntytd,BASE TABLE
+comp_na_daily_all,aco_indsta,BASE TABLE
+comp_na_daily_all,aco_indstq,BASE TABLE
+comp_na_daily_all,aco_indstytd,BASE TABLE
+comp_na_daily_all,aco_notesa,BASE TABLE
+comp_na_daily_all,aco_notesq,BASE TABLE
+comp_na_daily_all,aco_notessa,BASE TABLE
+comp_na_daily_all,aco_notesytd,BASE TABLE
+comp_na_daily_all,aco_pnfnda,BASE TABLE
+comp_na_daily_all,aco_pnfndq,BASE TABLE
+comp_na_daily_all,aco_pnfndytd,BASE TABLE
+comp_na_daily_all,aco_pnfnta,BASE TABLE
+comp_na_daily_all,aco_pnfntq,BASE TABLE
+comp_na_daily_all,aco_pnfntytd,BASE TABLE
+comp_na_daily_all,aco_transa,BASE TABLE
+comp_na_daily_all,aco_transq,BASE TABLE
+comp_na_daily_all,aco_transsa,BASE TABLE
+comp_na_daily_all,aco_transytd,BASE TABLE
+comp_na_daily_all,adsprate,BASE TABLE
+comp_na_daily_all,asec_amda,BASE TABLE
+comp_na_daily_all,asec_imda,BASE TABLE
+comp_na_daily_all,asec_notesa,BASE TABLE
+comp_na_daily_all,asec_notesq,BASE TABLE
+comp_na_daily_all,asec_transa,BASE TABLE
+comp_na_daily_all,asec_transq,BASE TABLE
+comp_na_daily_all,chars,BASE TABLE
+comp_na_daily_all,co_aacctchg,BASE TABLE
+comp_na_daily_all,co_aaudit,BASE TABLE
+comp_na_daily_all,co_acthist,BASE TABLE
+comp_na_daily_all,co_adesind,BASE TABLE
+comp_na_daily_all,co_adjfact,BASE TABLE
+comp_na_daily_all,co_afnd1,BASE TABLE
+comp_na_daily_all,co_afnd2,BASE TABLE
+comp_na_daily_all,co_afnddc1,BASE TABLE
+comp_na_daily_all,co_afnddc2,BASE TABLE
+comp_na_daily_all,co_afntind1,BASE TABLE
+comp_na_daily_all,co_afntind2,BASE TABLE
+comp_na_daily_all,co_ainvval,BASE TABLE
+comp_na_daily_all,co_amkt,BASE TABLE
+comp_na_daily_all,co_busdescl,BASE TABLE
+comp_na_daily_all,co_cotype,BASE TABLE
+comp_na_daily_all,co_filedate,BASE TABLE
+comp_na_daily_all,co_fortune,BASE TABLE
+comp_na_daily_all,co_hgic,BASE TABLE
+comp_na_daily_all,co_iacctchg,BASE TABLE
+comp_na_daily_all,co_iaudit,BASE TABLE
+comp_na_daily_all,co_idesind,BASE TABLE
+comp_na_daily_all,co_ifndq,BASE TABLE
+comp_na_daily_all,co_ifndsa,BASE TABLE
+comp_na_daily_all,co_ifndytd,BASE TABLE
+comp_na_daily_all,co_ifntq,BASE TABLE
+comp_na_daily_all,co_ifntsa,BASE TABLE
+comp_na_daily_all,co_ifntytd,BASE TABLE
+comp_na_daily_all,co_imkt,BASE TABLE
+comp_na_daily_all,co_industry,BASE TABLE
+comp_na_daily_all,co_ipcd,BASE TABLE
+comp_na_daily_all,co_mthly,BASE TABLE
+comp_na_daily_all,co_offtitl,BASE TABLE
+comp_na_daily_all,company,BASE TABLE
+comp_na_daily_all,currency,BASE TABLE
+comp_na_daily_all,dd_group,BASE TABLE
+comp_na_daily_all,dd_group_xref,BASE TABLE
+comp_na_daily_all,dd_item,BASE TABLE
+comp_na_daily_all,dd_package,BASE TABLE
+comp_na_daily_all,ecind_desc,BASE TABLE
+comp_na_daily_all,ecind_mth,BASE TABLE
+comp_na_daily_all,exrt_dly,BASE TABLE
+comp_na_daily_all,exrt_mth,BASE TABLE
+comp_na_daily_all,funda,BASE TABLE
+comp_na_daily_all,funda_fncd,BASE TABLE
+comp_na_daily_all,fundq,BASE TABLE
+comp_na_daily_all,fundq_fncd,BASE TABLE
+comp_na_daily_all,idx_ann,BASE TABLE
+comp_na_daily_all,idx_anndes,BASE TABLE
+comp_na_daily_all,idx_daily,BASE TABLE
+comp_na_daily_all,idx_index,BASE TABLE
+comp_na_daily_all,idx_mth,BASE TABLE
+comp_na_daily_all,idx_qrt,BASE TABLE
+comp_na_daily_all,idx_qrtdes,BASE TABLE
+comp_na_daily_all,idxcst_his,BASE TABLE
+comp_na_daily_all,indexcst_his,BASE TABLE
+comp_na_daily_all,io_qaggregate,BASE TABLE
+comp_na_daily_all,io_qbuysell,BASE TABLE
+comp_na_daily_all,io_qchanges,BASE TABLE
+comp_na_daily_all,io_qfloatadj,BASE TABLE
+comp_na_daily_all,io_qholders,BASE TABLE
+comp_na_daily_all,it_mbuysell,BASE TABLE
+comp_na_daily_all,it_msummary,BASE TABLE
+comp_na_daily_all,it_r_rltn,BASE TABLE
+comp_na_daily_all,names,BASE TABLE
+comp_na_daily_all,names_aco_indsta,BASE TABLE
+comp_na_daily_all,names_aco_indstq,BASE TABLE
+comp_na_daily_all,names_aco_pnfnda,BASE TABLE
+comp_na_daily_all,names_aco_pnfndq,BASE TABLE
+comp_na_daily_all,names_adsprate,BASE TABLE
+comp_na_daily_all,names_ix,BASE TABLE
+comp_na_daily_all,names_ix_cst,BASE TABLE
+comp_na_daily_all,names_seg,BASE TABLE
+comp_na_daily_all,namesd,BASE TABLE
+comp_na_daily_all,namesm,BASE TABLE
+comp_na_daily_all,namesq,BASE TABLE
+comp_na_daily_all,r_accstd,BASE TABLE
+comp_na_daily_all,r_acqmeth,BASE TABLE
+comp_na_daily_all,r_auditors,BASE TABLE
+comp_na_daily_all,r_auopic,BASE TABLE
+comp_na_daily_all,r_balpres,BASE TABLE
+comp_na_daily_all,r_cf_formt,BASE TABLE
+comp_na_daily_all,r_co_status,BASE TABLE
+comp_na_daily_all,r_coindpre,BASE TABLE
+comp_na_daily_all,r_compstat,BASE TABLE
+comp_na_daily_all,r_consol,BASE TABLE
+comp_na_daily_all,r_country,BASE TABLE
+comp_na_daily_all,r_cstclscd,BASE TABLE
+comp_na_daily_all,r_datacode,BASE TABLE
+comp_na_daily_all,r_datafmt,BASE TABLE
+comp_na_daily_all,r_divtaxmarker,BASE TABLE
+comp_na_daily_all,r_docsrce,BASE TABLE
+comp_na_daily_all,r_ex_codes,BASE TABLE
+comp_na_daily_all,r_exchgtier,BASE TABLE
+comp_na_daily_all,r_exrt_typ,BASE TABLE
+comp_na_daily_all,r_fndfntcd,BASE TABLE
+comp_na_daily_all,r_footnts,BASE TABLE
+comp_na_daily_all,r_foricd,BASE TABLE
+comp_na_daily_all,r_giccd,BASE TABLE
+comp_na_daily_all,r_hcalendr,BASE TABLE
+comp_na_daily_all,r_idxclscd,BASE TABLE
+comp_na_daily_all,r_inactvcd,BASE TABLE
+comp_na_daily_all,r_incstats,BASE TABLE
+comp_na_daily_all,r_indfmt,BASE TABLE
+comp_na_daily_all,r_indsec,BASE TABLE
+comp_na_daily_all,r_invval,BASE TABLE
+comp_na_daily_all,r_issuetyp,BASE TABLE
+comp_na_daily_all,r_majidxcl,BASE TABLE
+comp_na_daily_all,r_mic_codes,BASE TABLE
+comp_na_daily_all,r_naiccd,BASE TABLE
+comp_na_daily_all,r_notetype,BASE TABLE
+comp_na_daily_all,r_ntsubtype,BASE TABLE
+comp_na_daily_all,r_offcrso,BASE TABLE
+comp_na_daily_all,r_ogmethod,BASE TABLE
+comp_na_daily_all,r_opinions,BASE TABLE
+comp_na_daily_all,r_prc_stat,BASE TABLE
+comp_na_daily_all,r_qsrcdoc,BASE TABLE
+comp_na_daily_all,r_sec_stat,BASE TABLE
+comp_na_daily_all,r_secannfn,BASE TABLE
+comp_na_daily_all,r_sectors,BASE TABLE
+comp_na_daily_all,r_siccd,BASE TABLE
+comp_na_daily_all,r_spiicd,BASE TABLE
+comp_na_daily_all,r_spmicd,BASE TABLE
+comp_na_daily_all,r_statalrt,BASE TABLE
+comp_na_daily_all,r_states,BASE TABLE
+comp_na_daily_all,r_stko,BASE TABLE
+comp_na_daily_all,r_titles,BASE TABLE
+comp_na_daily_all,r_updates,BASE TABLE
+comp_na_daily_all,sec_adesind,BASE TABLE
+comp_na_daily_all,sec_adjfact,BASE TABLE
+comp_na_daily_all,sec_afnd,BASE TABLE
+comp_na_daily_all,sec_afnddc,BASE TABLE
+comp_na_daily_all,sec_afnt,BASE TABLE
+comp_na_daily_all,sec_divid,BASE TABLE
+comp_na_daily_all,sec_dprc,BASE TABLE
+comp_na_daily_all,sec_dtrt,BASE TABLE
+comp_na_daily_all,sec_history,BASE TABLE
+comp_na_daily_all,sec_idcurrent,BASE TABLE
+comp_na_daily_all,sec_idesind,BASE TABLE
+comp_na_daily_all,sec_idhist,BASE TABLE
+comp_na_daily_all,sec_ifnd,BASE TABLE
+comp_na_daily_all,sec_ifnt,BASE TABLE
+comp_na_daily_all,sec_mdivfn,BASE TABLE
+comp_na_daily_all,sec_mshare,BASE TABLE
+comp_na_daily_all,sec_msptfn,BASE TABLE
+comp_na_daily_all,sec_mth,BASE TABLE
+comp_na_daily_all,sec_mthdiv,BASE TABLE
+comp_na_daily_all,sec_mthprc,BASE TABLE
+comp_na_daily_all,sec_mthspt,BASE TABLE
+comp_na_daily_all,sec_mthtrt,BASE TABLE
+comp_na_daily_all,sec_shortint,BASE TABLE
+comp_na_daily_all,sec_shortint_legacy,BASE TABLE
+comp_na_daily_all,sec_spind,BASE TABLE
+comp_na_daily_all,sec_split,BASE TABLE
+comp_na_daily_all,secd,BASE TABLE
+comp_na_daily_all,secm,BASE TABLE
+comp_na_daily_all,security,BASE TABLE
+comp_na_daily_all,sedolgvkey,BASE TABLE
+comp_na_daily_all,seg_ann,BASE TABLE
+comp_na_daily_all,seg_annfund,BASE TABLE
+comp_na_daily_all,seg_customer,BASE TABLE
+comp_na_daily_all,seg_geo,BASE TABLE
+comp_na_daily_all,seg_naics,BASE TABLE
+comp_na_daily_all,seg_product,BASE TABLE
+comp_na_daily_all,seg_type,BASE TABLE
+comp_na_daily_all,spidx_cst,BASE TABLE
+comp_na_daily_all,spind,BASE TABLE
+comp_na_daily_all,spind_dly,BASE TABLE
+comp_na_daily_all,spind_mth,BASE TABLE
+comp_na_daily_all,wrds_idx_cst_current,BASE TABLE
+comp_na_daily_all,wrds_ratios,BASE TABLE
+comp_na_daily_all,wrds_seg_customer,BASE TABLE
+comp_na_daily_all,wrds_seg_geo,BASE TABLE
+comp_na_daily_all,wrds_seg_product,BASE TABLE
+comp_na_daily_all,wrds_segmerged,BASE TABLE
+comp_na_daily_all,xfl_column,BASE TABLE
+comp_na_daily_all,xfl_table,BASE TABLE
+crsp,acti,VIEW
+crsp,asia,VIEW
+crsp,asib,VIEW
+crsp,asic,VIEW
+crsp,asio,VIEW
+crsp,asix,VIEW
+crsp,bmdebt,VIEW
+crsp,bmheader,VIEW
+crsp,bmpaymts,VIEW
+crsp,bmquotes,VIEW
+crsp,bmyield,VIEW
+crsp,bndprt06,VIEW
+crsp,bndprt12,VIEW
+crsp,bxcalind,VIEW
+crsp,bxdlyind,VIEW
+crsp,bxmthind,VIEW
+crsp,bxquotes,VIEW
+crsp,bxyield,VIEW
+crsp,cap,VIEW
+crsp,ccm_lookup,VIEW
+crsp,ccm_qvards,VIEW
+crsp,ccmxpf_linktable,VIEW
+crsp,ccmxpf_lnkhist,VIEW
+crsp,ccmxpf_lnkrng,VIEW
+crsp,ccmxpf_lnkused,VIEW
+crsp,comphead,VIEW
+crsp,comphist,VIEW
+crsp,compmaster,VIEW
+crsp,contact_info,VIEW
+crsp,core,VIEW
+crsp,crsp_cik_map,VIEW
+crsp,crsp_daily_data,VIEW
+crsp,crsp_header,VIEW
+crsp,crsp_monthly_data,VIEW
+crsp,crsp_names,VIEW
+crsp,crsp_portno_map,VIEW
+crsp,crsp_ziman_daily_index,VIEW
+crsp,crsp_ziman_monthly_index,VIEW
+crsp,cs20yr,VIEW
+crsp,cs5yr,VIEW
+crsp,cs90d,VIEW
+crsp,cst_hist,VIEW
+crsp,daily_nav,VIEW
+crsp,daily_nav_ret,VIEW
+crsp,daily_returns,VIEW
+crsp,dividends,VIEW
+crsp,dport1,VIEW
+crsp,dport2,VIEW
+crsp,dport3,VIEW
+crsp,dport4,VIEW
+crsp,dport5,VIEW
+crsp,dport6,VIEW
+crsp,dport7,VIEW
+crsp,dport8,VIEW
+crsp,dport9,VIEW
+crsp,dsbc,VIEW
+crsp,dsbo,VIEW
+crsp,dse,VIEW
+crsp,dse62,VIEW
+crsp,dse62delist,VIEW
+crsp,dse62dist,VIEW
+crsp,dse62exchdates,VIEW
+crsp,dse62names,VIEW
+crsp,dse62nasdin,VIEW
+crsp,dse62shares,VIEW
+crsp,dseall,VIEW
+crsp,dseall62,VIEW
+crsp,dsedelist,VIEW
+crsp,dsedist,VIEW
+crsp,dseexchdates,VIEW
+crsp,dsenames,VIEW
+crsp,dsenasdin,VIEW
+crsp,dseshares,VIEW
+crsp,dsf,VIEW
+crsp,dsf62,VIEW
+crsp,dsf62_v2,VIEW
+crsp,dsf_v2,VIEW
+crsp,dsfhdr,VIEW
+crsp,dsfhdr62,VIEW
+crsp,dsi,VIEW
+crsp,dsi62,VIEW
+crsp,dsia,VIEW
+crsp,dsib,VIEW
+crsp,dsic,VIEW
+crsp,dsio,VIEW
+crsp,dsir,VIEW
+crsp,dsix,VIEW
+crsp,dsiy,VIEW
+crsp,dsp500,VIEW
+crsp,dsp500_v2,VIEW
+crsp,dsp500list,VIEW
+crsp,dsp500list_v2,VIEW
+crsp,dsp500p,VIEW
+crsp,dssc,VIEW
+crsp,dsso,VIEW
+crsp,eod_cap,VIEW
+crsp,eod_core,VIEW
+crsp,eod_esg,VIEW
+crsp,eod_sector,VIEW
+crsp,eod_vg,VIEW
+crsp,erdport1,VIEW
+crsp,erdport2,VIEW
+crsp,erdport3,VIEW
+crsp,erdport4,VIEW
+crsp,erdport5,VIEW
+crsp,erdport6,VIEW
+crsp,erdport7,VIEW
+crsp,erdport8,VIEW
+crsp,erdport9,VIEW
+crsp,ermport1,VIEW
+crsp,ermport2,VIEW
+crsp,ermport3,VIEW
+crsp,ermport4,VIEW
+crsp,ermport5,VIEW
+crsp,esg,VIEW
+crsp,fbpri,VIEW
+crsp,fbyld,VIEW
+crsp,front_load,VIEW
+crsp,front_load_det,VIEW
+crsp,front_load_grp,VIEW
+crsp,fund_fees,VIEW
+crsp,fund_flows,VIEW
+crsp,fund_hdr,VIEW
+crsp,fund_hdr_hist,VIEW
+crsp,fund_names,VIEW
+crsp,fund_style,VIEW
+crsp,fund_summary,VIEW
+crsp,fund_summary2,VIEW
+crsp,fwdask06,VIEW
+crsp,fwdask12,VIEW
+crsp,fwdave06,VIEW
+crsp,fwdave12,VIEW
+crsp,fwdbid06,VIEW
+crsp,fwdbid12,VIEW
+crsp,hldask06,VIEW
+crsp,hldask12,VIEW
+crsp,hldave06,VIEW
+crsp,hldave12,VIEW
+crsp,hldbid06,VIEW
+crsp,hldbid12,VIEW
+crsp,holdings,VIEW
+crsp,holdings_co_info,VIEW
+crsp,idx_const_close_pf_v2,VIEW
+crsp,idx_const_close_v2,VIEW
+crsp,idx_const_open_pf_v2,VIEW
+crsp,idx_const_open_proj_v2,VIEW
+crsp,idx_const_open_v2,VIEW
+crsp,idx_levels,VIEW
+crsp,inddlyseriesdata,VIEW
+crsp,inddlyseriesdata62,VIEW
+crsp,inddlyseriesdata_ind,VIEW
+crsp,index_descriptions,VIEW
+crsp,index_type_map,VIEW
+crsp,indfamilyinfohdr,VIEW
+crsp,indfamilyinfohdr62,VIEW
+crsp,indfamilyinfohdr_ind,VIEW
+crsp,indissrebalancesummary_ind,VIEW
+crsp,indmthseriesdata,VIEW
+crsp,indmthseriesdata62,VIEW
+crsp,indmthseriesdata_ind,VIEW
+crsp,indsecrebalancesummary_ind,VIEW
+crsp,indseriesinfohdr,VIEW
+crsp,indseriesinfohdr62,VIEW
+crsp,indseriesinfohdr_ind,VIEW
+crsp,mbi,VIEW
+crsp,mbmdat,VIEW
+crsp,mbmhdr,VIEW
+crsp,mbx,VIEW
+crsp,mbxid,VIEW
+crsp,mcti,VIEW
+crsp,metacalendarperiod,VIEW
+crsp,metacalendarperiod62,VIEW
+crsp,metacalendarperiod_ind,VIEW
+crsp,metacolumncoverage,VIEW
+crsp,metacolumncoverage62,VIEW
+crsp,metacolumncoverage_ind,VIEW
+crsp,metacolumninfo,VIEW
+crsp,metacolumninfo62,VIEW
+crsp,metacolumninfo_ind,VIEW
+crsp,metaexchangecalendar,VIEW
+crsp,metaexchangecalendar62,VIEW
+crsp,metaexchangecalendar_ind,VIEW
+crsp,metafileinfo,VIEW
+crsp,metafileinfo62,VIEW
+crsp,metafileinfo_ind,VIEW
+crsp,metaflagcoverage,VIEW
+crsp,metaflagcoverage62,VIEW
+crsp,metaflagcoverage_ind,VIEW
+crsp,metaflaginfo,VIEW
+crsp,metaflaginfo62,VIEW
+crsp,metaflaginfo_ind,VIEW
+crsp,metaflagtype,VIEW
+crsp,metaflagtype62,VIEW
+crsp,metaflagtype_ind,VIEW
+crsp,metaiteminfo,VIEW
+crsp,metaiteminfo62,VIEW
+crsp,metaiteminfo_ind,VIEW
+crsp,metasiztociz,VIEW
+crsp,metasiztociz62,VIEW
+crsp,metasiztociz_ind,VIEW
+crsp,mfdbname,VIEW
+crsp,mhista,VIEW
+crsp,mhistn,VIEW
+crsp,mhistq,VIEW
+crsp,monthly_nav,VIEW
+crsp,monthly_returns,VIEW
+crsp,monthly_tna,VIEW
+crsp,monthly_tna_ret_nav,VIEW
+crsp,mport1,VIEW
+crsp,mport2,VIEW
+crsp,mport3,VIEW
+crsp,mport4,VIEW
+crsp,mport5,VIEW
+crsp,mse,VIEW
+crsp,mse62,VIEW
+crsp,mse62delist,VIEW
+crsp,mse62dist,VIEW
+crsp,mse62exchdates,VIEW
+crsp,mse62names,VIEW
+crsp,mse62nasdin,VIEW
+crsp,mse62shares,VIEW
+crsp,mseall,VIEW
+crsp,mseall62,VIEW
+crsp,msedelist,VIEW
+crsp,msedist,VIEW
+crsp,mseexchdates,VIEW
+crsp,msenames,VIEW
+crsp,msenasdin,VIEW
+crsp,mseshares,VIEW
+crsp,msf,VIEW
+crsp,msf62,VIEW
+crsp,msf62_v2,VIEW
+crsp,msf_v2,VIEW
+crsp,msfhdr,VIEW
+crsp,msfhdr62,VIEW
+crsp,msi,VIEW
+crsp,msi62,VIEW
+crsp,msia,VIEW
+crsp,msib,VIEW
+crsp,msic,VIEW
+crsp,msio,VIEW
+crsp,msir,VIEW
+crsp,msix,VIEW
+crsp,msiy,VIEW
+crsp,msp500,VIEW
+crsp,msp500_v2,VIEW
+crsp,msp500list,VIEW
+crsp,msp500list_v2,VIEW
+crsp,msp500p,VIEW
+crsp,portnomap,VIEW
+crsp,priask06,VIEW
+crsp,priask12,VIEW
+crsp,priave06,VIEW
+crsp,priave12,VIEW
+crsp,pribid06,VIEW
+crsp,pribid12,VIEW
+crsp,price_type,VIEW
+crsp,property_type,VIEW
+crsp,qcti,VIEW
+crsp,qsia,VIEW
+crsp,qsib,VIEW
+crsp,qsic,VIEW
+crsp,qsio,VIEW
+crsp,qsix,VIEW
+crsp,rear_load,VIEW
+crsp,rear_load_det,VIEW
+crsp,rear_load_grp,VIEW
+crsp,rebala,VIEW
+crsp,rebaln,VIEW
+crsp,rebalq,VIEW
+crsp,reit_type,VIEW
+crsp,riskfree,VIEW
+crsp,s6z_agg_ann,VIEW
+crsp,s6z_agg_ann_legacy,VIEW
+crsp,s6z_agg_mth,VIEW
+crsp,s6z_agg_mth_legacy,VIEW
+crsp,s6z_agg_qtr,VIEW
+crsp,s6z_agg_qtr_legacy,VIEW
+crsp,s6z_del,VIEW
+crsp,s6z_del_legacy,VIEW
+crsp,s6z_dind,VIEW
+crsp,s6z_dind_legacy,VIEW
+crsp,s6z_dis,VIEW
+crsp,s6z_dis_legacy,VIEW
+crsp,s6z_dp_dly,VIEW
+crsp,s6z_dp_dly_legacy,VIEW
+crsp,s6z_ds_dly,VIEW
+crsp,s6z_ds_dly_legacy,VIEW
+crsp,s6z_hdr,VIEW
+crsp,s6z_hdr_legacy,VIEW
+crsp,s6z_indhdr,VIEW
+crsp,s6z_indhdr_legacy,VIEW
+crsp,s6z_mdel,VIEW
+crsp,s6z_mdel_legacy,VIEW
+crsp,s6z_mind,VIEW
+crsp,s6z_mind_legacy,VIEW
+crsp,s6z_mth,VIEW
+crsp,s6z_mth_legacy,VIEW
+crsp,s6z_nam,VIEW
+crsp,s6z_nam_legacy,VIEW
+crsp,s6z_ndi,VIEW
+crsp,s6z_ndi_legacy,VIEW
+crsp,s6z_shr,VIEW
+crsp,s6z_shr_legacy,VIEW
+crsp,saz_agg_ann,VIEW
+crsp,saz_agg_ann_legacy,VIEW
+crsp,saz_agg_mth,VIEW
+crsp,saz_agg_mth_legacy,VIEW
+crsp,saz_agg_qtr,VIEW
+crsp,saz_agg_qtr_legacy,VIEW
+crsp,saz_del,VIEW
+crsp,saz_del_legacy,VIEW
+crsp,saz_dind,VIEW
+crsp,saz_dind_legacy,VIEW
+crsp,saz_dis,VIEW
+crsp,saz_dis_legacy,VIEW
+crsp,saz_dp_dly,VIEW
+crsp,saz_dp_dly_legacy,VIEW
+crsp,saz_ds_dly,VIEW
+crsp,saz_ds_dly_legacy,VIEW
+crsp,saz_hdr,VIEW
+crsp,saz_hdr_legacy,VIEW
+crsp,saz_indhdr,VIEW
+crsp,saz_indhdr_legacy,VIEW
+crsp,saz_mdel,VIEW
+crsp,saz_mdel_legacy,VIEW
+crsp,saz_mind,VIEW
+crsp,saz_mind_legacy,VIEW
+crsp,saz_mth,VIEW
+crsp,saz_mth_legacy,VIEW
+crsp,saz_nam,VIEW
+crsp,saz_nam_legacy,VIEW
+crsp,saz_ndi,VIEW
+crsp,saz_ndi_legacy,VIEW
+crsp,saz_shr,VIEW
+crsp,saz_shr_legacy,VIEW
+crsp,sechead,VIEW
+crsp,sechist,VIEW
+crsp,sector,VIEW
+crsp,sfz_dind,VIEW
+crsp,sfz_dind_legacy,VIEW
+crsp,sfz_indhdr,VIEW
+crsp,sfz_indhdr_legacy,VIEW
+crsp,sfz_mbr,VIEW
+crsp,sfz_mbr_legacy,VIEW
+crsp,sfz_mind,VIEW
+crsp,sfz_mind_legacy,VIEW
+crsp,sfz_portd,VIEW
+crsp,sfz_portd_legacy,VIEW
+crsp,sfz_portm,VIEW
+crsp,sfz_portm_legacy,VIEW
+crsp,sfz_rb,VIEW
+crsp,sfz_rb_legacy,VIEW
+crsp,stkannsecuritydata,VIEW
+crsp,stkannsecuritydata62,VIEW
+crsp,stkdelists,VIEW
+crsp,stkdelists62,VIEW
+crsp,stkdistributions,VIEW
+crsp,stkdistributions62,VIEW
+crsp,stkdlycumulativeadjfactor,VIEW
+crsp,stkdlycumulativeadjfactor62,VIEW
+crsp,stkdlysecuritydata,VIEW
+crsp,stkdlysecuritydata62,VIEW
+crsp,stkdlysecurityprimarydata,VIEW
+crsp,stkdlysecurityprimarydata62,VIEW
+crsp,stkindissuerstatistics_ind,VIEW
+crsp,stkindmembership_ind,VIEW
+crsp,stkindsecuritystatistics_ind,VIEW
+crsp,stkissuerinfohdr,VIEW
+crsp,stkissuerinfohdr62,VIEW
+crsp,stkissuerinfohist,VIEW
+crsp,stkissuerinfohist62,VIEW
+crsp,stkmthcumulativeadjfactor,VIEW
+crsp,stkmthcumulativeadjfactor62,VIEW
+crsp,stkmthfloatshares,VIEW
+crsp,stkmthfloatshares62,VIEW
+crsp,stkmthsecuritydata,VIEW
+crsp,stkmthsecuritydata62,VIEW
+crsp,stkqtrsecuritydata,VIEW
+crsp,stkqtrsecuritydata62,VIEW
+crsp,stksecurityinfohdr,VIEW
+crsp,stksecurityinfohdr62,VIEW
+crsp,stksecurityinfohist,VIEW
+crsp,stksecurityinfohist62,VIEW
+crsp,stkshares,VIEW
+crsp,stkshares62,VIEW
+crsp,stock_qvards,VIEW
+crsp,stocknames,VIEW
+crsp,stocknames62,VIEW
+crsp,stocknames62_v2,VIEW
+crsp,stocknames_v2,VIEW
+crsp,sub_property_type,VIEW
+crsp,tfz_dly,VIEW
+crsp,tfz_dly_cd,VIEW
+crsp,tfz_dly_cpi,VIEW
+crsp,tfz_dly_ft,VIEW
+crsp,tfz_dly_rf2,VIEW
+crsp,tfz_dly_ts2,VIEW
+crsp,tfz_idx,VIEW
+crsp,tfz_iss,VIEW
+crsp,tfz_mast,VIEW
+crsp,tfz_mth,VIEW
+crsp,tfz_mth_bp,VIEW
+crsp,tfz_mth_cd,VIEW
+crsp,tfz_mth_cpi,VIEW
+crsp,tfz_mth_fb,VIEW
+crsp,tfz_mth_ft,VIEW
+crsp,tfz_mth_rf,VIEW
+crsp,tfz_mth_rf2,VIEW
+crsp,tfz_mth_ts,VIEW
+crsp,tfz_mth_ts2,VIEW
+crsp,tfz_pay,VIEW
+crsp,vg,VIEW
+crsp,wrds_dailyindexret62_query,VIEW
+crsp,wrds_dailyindexret_query,VIEW
+crsp,wrds_dsf62v2_query,VIEW
+crsp,wrds_dsfv2_query,VIEW
+crsp,wrds_inddlytranspose_query,VIEW
+crsp,wrds_indmthtranspose_query,VIEW
+crsp,wrds_monthlyindexret62_query,VIEW
+crsp,wrds_monthlyindexret_query,VIEW
+crsp,wrds_msf62v2_query,VIEW
+crsp,wrds_msfv2_query,VIEW
+crsp,wrds_names62_query,VIEW
+crsp,wrds_names_query,VIEW
+crsp,yldask06,VIEW
+crsp,yldask12,VIEW
+crsp,yldave06,VIEW
+crsp,yldave12,VIEW
+crsp,yldbid06,VIEW
+crsp,yldbid12,VIEW
+crsp,ziman_reit_info,VIEW
+crsp,zr_hdrnames,VIEW
+crsp_a_ccm,ccm_lookup,BASE TABLE
+crsp_a_ccm,ccm_qvards,BASE TABLE
+crsp_a_ccm,ccmxpf_linktable,BASE TABLE
+crsp_a_ccm,ccmxpf_lnkhist,BASE TABLE
+crsp_a_ccm,ccmxpf_lnkrng,BASE TABLE
+crsp_a_ccm,ccmxpf_lnkused,BASE TABLE
+crsp_a_ccm,comphead,BASE TABLE
+crsp_a_ccm,comphist,BASE TABLE
+crsp_a_ccm,compmaster,BASE TABLE
+crsp_a_ccm,cst_hist,BASE TABLE
+crsp_a_ccm,sechead,BASE TABLE
+crsp_a_ccm,sechist,BASE TABLE
+crsp_a_stock,dse,BASE TABLE
+crsp_a_stock,dseall,BASE TABLE
+crsp_a_stock,dsedelist,BASE TABLE
+crsp_a_stock,dsedist,BASE TABLE
+crsp_a_stock,dseexchdates,BASE TABLE
+crsp_a_stock,dsenames,BASE TABLE
+crsp_a_stock,dsenasdin,BASE TABLE
+crsp_a_stock,dseshares,BASE TABLE
+crsp_a_stock,dsf,BASE TABLE
+crsp_a_stock,dsf_v2,BASE TABLE
+crsp_a_stock,dsfhdr,BASE TABLE
+crsp_a_stock,dsi,BASE TABLE
+crsp_a_stock,dsiy,BASE TABLE
+crsp_a_stock,inddlyseriesdata,BASE TABLE
+crsp_a_stock,indfamilyinfohdr,BASE TABLE
+crsp_a_stock,indmthseriesdata,BASE TABLE
+crsp_a_stock,indseriesinfohdr,BASE TABLE
+crsp_a_stock,metacalendarperiod,BASE TABLE
+crsp_a_stock,metacolumncoverage,BASE TABLE
+crsp_a_stock,metacolumninfo,BASE TABLE
+crsp_a_stock,metaexchangecalendar,BASE TABLE
+crsp_a_stock,metafileinfo,BASE TABLE
+crsp_a_stock,metaflagcoverage,BASE TABLE
+crsp_a_stock,metaflaginfo,BASE TABLE
+crsp_a_stock,metaflagtype,BASE TABLE
+crsp_a_stock,metaiteminfo,BASE TABLE
+crsp_a_stock,metasiztociz,BASE TABLE
+crsp_a_stock,mse,BASE TABLE
+crsp_a_stock,mseall,BASE TABLE
+crsp_a_stock,msedelist,BASE TABLE
+crsp_a_stock,msedist,BASE TABLE
+crsp_a_stock,mseexchdates,BASE TABLE
+crsp_a_stock,msenames,BASE TABLE
+crsp_a_stock,msenasdin,BASE TABLE
+crsp_a_stock,mseshares,BASE TABLE
+crsp_a_stock,msf,BASE TABLE
+crsp_a_stock,msf_v2,BASE TABLE
+crsp_a_stock,msfhdr,BASE TABLE
+crsp_a_stock,msi,BASE TABLE
+crsp_a_stock,msiy,BASE TABLE
+crsp_a_stock,saz_agg_ann,BASE TABLE
+crsp_a_stock,saz_agg_ann_legacy,BASE TABLE
+crsp_a_stock,saz_agg_mth,BASE TABLE
+crsp_a_stock,saz_agg_mth_legacy,BASE TABLE
+crsp_a_stock,saz_agg_qtr,BASE TABLE
+crsp_a_stock,saz_agg_qtr_legacy,BASE TABLE
+crsp_a_stock,saz_del,BASE TABLE
+crsp_a_stock,saz_del_legacy,BASE TABLE
+crsp_a_stock,saz_dind,BASE TABLE
+crsp_a_stock,saz_dind_legacy,BASE TABLE
+crsp_a_stock,saz_dis,BASE TABLE
+crsp_a_stock,saz_dis_legacy,BASE TABLE
+crsp_a_stock,saz_dp_dly,BASE TABLE
+crsp_a_stock,saz_dp_dly_legacy,BASE TABLE
+crsp_a_stock,saz_ds_dly,BASE TABLE
+crsp_a_stock,saz_ds_dly_legacy,BASE TABLE
+crsp_a_stock,saz_hdr,BASE TABLE
+crsp_a_stock,saz_hdr_legacy,BASE TABLE
+crsp_a_stock,saz_indhdr,BASE TABLE
+crsp_a_stock,saz_indhdr_legacy,BASE TABLE
+crsp_a_stock,saz_mdel,BASE TABLE
+crsp_a_stock,saz_mdel_legacy,BASE TABLE
+crsp_a_stock,saz_mind,BASE TABLE
+crsp_a_stock,saz_mind_legacy,BASE TABLE
+crsp_a_stock,saz_mth,BASE TABLE
+crsp_a_stock,saz_mth_legacy,BASE TABLE
+crsp_a_stock,saz_nam,BASE TABLE
+crsp_a_stock,saz_nam_legacy,BASE TABLE
+crsp_a_stock,saz_ndi,BASE TABLE
+crsp_a_stock,saz_ndi_legacy,BASE TABLE
+crsp_a_stock,saz_shr,BASE TABLE
+crsp_a_stock,saz_shr_legacy,BASE TABLE
+crsp_a_stock,stkannsecuritydata,BASE TABLE
+crsp_a_stock,stkdelists,BASE TABLE
+crsp_a_stock,stkdistributions,BASE TABLE
+crsp_a_stock,stkdlycumulativeadjfactor,BASE TABLE
+crsp_a_stock,stkdlysecuritydata,BASE TABLE
+crsp_a_stock,stkdlysecurityprimarydata,BASE TABLE
+crsp_a_stock,stkissuerinfohdr,BASE TABLE
+crsp_a_stock,stkissuerinfohist,BASE TABLE
+crsp_a_stock,stkmthcumulativeadjfactor,BASE TABLE
+crsp_a_stock,stkmthfloatshares,BASE TABLE
+crsp_a_stock,stkmthsecuritydata,BASE TABLE
+crsp_a_stock,stkqtrsecuritydata,BASE TABLE
+crsp_a_stock,stksecurityinfohdr,BASE TABLE
+crsp_a_stock,stksecurityinfohist,BASE TABLE
+crsp_a_stock,stkshares,BASE TABLE
+crsp_a_stock,stock_qvards,BASE TABLE
+crsp_a_stock,stocknames,BASE TABLE
+crsp_a_stock,stocknames_v2,BASE TABLE
+crsp_a_stock,wrds_dailyindexret_query,BASE TABLE
+crsp_a_stock,wrds_dsfv2_query,BASE TABLE
+crsp_a_stock,wrds_monthlyindexret_query,BASE TABLE
+crsp_a_stock,wrds_msfv2_query,BASE TABLE
+crsp_a_stock,wrds_names_query,BASE TABLE
+ff,factors_china,VIEW
+ff,factors_daily,VIEW
+ff,factors_monthly,VIEW
+ff,fivefactors_daily,VIEW
+ff,fivefactors_monthly,VIEW
+ff,industry12,VIEW
+ff,industry48,VIEW
+ff,liq_ps,VIEW
+ff,liq_sadka,VIEW
+ff,portfolios,VIEW
+ff,portfolios25,VIEW
+ff,portfolios_d,VIEW
+ff_all,factors_china,BASE TABLE
+ff_all,factors_daily,BASE TABLE
+ff_all,factors_monthly,BASE TABLE
+ff_all,fivefactors_daily,BASE TABLE
+ff_all,fivefactors_monthly,BASE TABLE
+ff_all,industry12,BASE TABLE
+ff_all,industry48,BASE TABLE
+ff_all,liq_ps,BASE TABLE
+ff_all,liq_sadka,BASE TABLE
+ff_all,portfolios,BASE TABLE
+ff_all,portfolios25,BASE TABLE
+ff_all,portfolios_d,BASE TABLE
+frb,fx_daily,VIEW
+frb,fx_monthly,VIEW
+frb,rates_daily,VIEW
+frb,rates_monthly,VIEW
+frb_all,fx_daily,BASE TABLE
+frb_all,fx_monthly,BASE TABLE
+frb_all,rates_daily,BASE TABLE
+frb_all,rates_monthly,BASE TABLE
+ibes,act_epsint,VIEW
+ibes,act_epsus,VIEW
+ibes,act_xepsint,VIEW
+ibes,act_xepsus,VIEW
+ibes,actg,VIEW
+ibes,actgu,VIEW
+ibes,actpsum_epsint,VIEW
+ibes,actpsum_epsus,VIEW
+ibes,actpsum_xepsint,VIEW
+ibes,actpsum_xepsus,VIEW
+ibes,actpsumu_epsint,VIEW
+ibes,actpsumu_epsus,VIEW
+ibes,actpsumu_xepsint,VIEW
+ibes,actpsumu_xepsus,VIEW
+ibes,actu_epsint,VIEW
+ibes,actu_epsus,VIEW
+ibes,actu_xepsint,VIEW
+ibes,actu_xepsus,VIEW
+ibes,adj,VIEW
+ibes,adjsum,VIEW
+ibes,cfnsum,VIEW
+ibes,curr,VIEW
+ibes,currnew,VIEW
+ibes,det_epsint,VIEW
+ibes,det_epsus,VIEW
+ibes,det_guidance,VIEW
+ibes,det_guidance_ext,VIEW
+ibes,det_xepsint,VIEW
+ibes,det_xepsus,VIEW
+ibes,detsecd_sepint,VIEW
+ibes,detsecd_xsepint,VIEW
+ibes,detu_epsint,VIEW
+ibes,detu_epsus,VIEW
+ibes,detu_xepsint,VIEW
+ibes,detu_xepsus,VIEW
+ibes,detusecd_sepint,VIEW
+ibes,detusecd_xsepint,VIEW
+ibes,eurx,VIEW
+ibes,exc_epsint,VIEW
+ibes,exc_epsus,VIEW
+ibes,exc_xepsint,VIEW
+ibes,exc_xepsus,VIEW
+ibes,excsecd_sepint,VIEW
+ibes,excsecd_xsepint,VIEW
+ibes,excu_epsint,VIEW
+ibes,excu_epsus,VIEW
+ibes,excu_xepsint,VIEW
+ibes,excu_xepsus,VIEW
+ibes,excusecd_sepint,VIEW
+ibes,excusecd_xsepint,VIEW
+ibes,glacct,VIEW
+ibes,glaction,VIEW
+ibes,glcode,VIEW
+ibes,glcountry,VIEW
+ibes,gldiff,VIEW
+ibes,glperiod,VIEW
+ibes,glrange,VIEW
+ibes,glunit,VIEW
+ibes,hdxrati,VIEW
+ibes,hsxrat,VIEW
+ibes,id,VIEW
+ibes,id_guidance,VIEW
+ibes,id_guidance_ext,VIEW
+ibes,idsum,VIEW
+ibes,igaact,VIEW
+ibes,igachg,VIEW
+ibes,igactryactdata,VIEW
+ibes,igactryestdata,VIEW
+ibes,igaebgdates,VIEW
+ibes,igaest,VIEW
+ibes,igaindactdata,VIEW
+ibes,igaindestdata,VIEW
+ibes,igainfo,VIEW
+ibes,igarussactdata,VIEW
+ibes,igarussestdata,VIEW
+ibes,igaspactdata,VIEW
+ibes,igaspestdata,VIEW
+ibes,igatopixactdata,VIEW
+ibes,igatopixestdata,VIEW
+ibes,nact_epsint,VIEW
+ibes,nact_epsus,VIEW
+ibes,nact_xepsint,VIEW
+ibes,nact_xepsus,VIEW
+ibes,nactg,VIEW
+ibes,nactgu,VIEW
+ibes,nactpsum_epsint,VIEW
+ibes,nactpsum_epsus,VIEW
+ibes,nactpsum_xepsint,VIEW
+ibes,nactpsum_xepsus,VIEW
+ibes,nactpsumu_epsint,VIEW
+ibes,nactpsumu_epsus,VIEW
+ibes,nactpsumu_xepsint,VIEW
+ibes,nactpsumu_xepsus,VIEW
+ibes,nactu_epsint,VIEW
+ibes,nactu_epsus,VIEW
+ibes,nactu_xepsint,VIEW
+ibes,nactu_xepsus,VIEW
+ibes,ncurr,VIEW
+ibes,ndet_epsint,VIEW
+ibes,ndet_epsus,VIEW
+ibes,ndet_xepsint,VIEW
+ibes,ndet_xepsus,VIEW
+ibes,ndetsecd_sepint,VIEW
+ibes,ndetsecd_xsepint,VIEW
+ibes,ndetu_epsint,VIEW
+ibes,ndetu_epsus,VIEW
+ibes,ndetu_xepsint,VIEW
+ibes,ndetu_xepsus,VIEW
+ibes,ndetusecd_sepint,VIEW
+ibes,ndetusecd_xsepint,VIEW
+ibes,newact,VIEW
+ibes,newactu,VIEW
+ibes,newnact,VIEW
+ibes,newnactu,VIEW
+ibes,nexc_epsint,VIEW
+ibes,nexc_epsus,VIEW
+ibes,nexc_xepsint,VIEW
+ibes,nexc_xepsus,VIEW
+ibes,nexcsecd_sepint,VIEW
+ibes,nexcsecd_xsepint,VIEW
+ibes,nexcu_epsint,VIEW
+ibes,nexcu_epsus,VIEW
+ibes,nexcu_xepsint,VIEW
+ibes,nexcu_xepsus,VIEW
+ibes,nexcusecd_sepint,VIEW
+ibes,nexcusecd_xsepint,VIEW
+ibes,nptgdet,VIEW
+ibes,nptgdetu,VIEW
+ibes,nptgsum,VIEW
+ibes,nptgsumu,VIEW
+ibes,nract_epsint,VIEW
+ibes,nract_epsus,VIEW
+ibes,nract_xepsint,VIEW
+ibes,nract_xepsus,VIEW
+ibes,nractu_epsint,VIEW
+ibes,nractu_epsus,VIEW
+ibes,nractu_xepsint,VIEW
+ibes,nractu_xepsus,VIEW
+ibes,nsecdssum,VIEW
+ibes,nsecdssumu,VIEW
+ibes,nstatsum_epsint,VIEW
+ibes,nstatsum_epsus,VIEW
+ibes,nstatsum_xepsint,VIEW
+ibes,nstatsum_xepsus,VIEW
+ibes,nstatsumu_epsint,VIEW
+ibes,nstatsumu_epsus,VIEW
+ibes,nstatsumu_xepsint,VIEW
+ibes,nstatsumu_xepsus,VIEW
+ibes,nsurpsum,VIEW
+ibes,nsurpsumu,VIEW
+ibes,pansum,VIEW
+ibes,ptgdet,VIEW
+ibes,ptgdetu,VIEW
+ibes,ptgsum,VIEW
+ibes,ptgsumu,VIEW
+ibes,ract_epsint,VIEW
+ibes,ract_epsus,VIEW
+ibes,ract_xepsint,VIEW
+ibes,ract_xepsus,VIEW
+ibes,ractu_epsint,VIEW
+ibes,ractu_epsus,VIEW
+ibes,ractu_xepsint,VIEW
+ibes,ractu_xepsus,VIEW
+ibes,recddet,VIEW
+ibes,recdid,VIEW
+ibes,recdidsum,VIEW
+ibes,recdstp,VIEW
+ibes,recdsum,VIEW
+ibes,secdrevm,VIEW
+ibes,secdssum,VIEW
+ibes,secdssumu,VIEW
+ibes,split_guidance,VIEW
+ibes,statsum_epsint,VIEW
+ibes,statsum_epsus,VIEW
+ibes,statsum_xepsint,VIEW
+ibes,statsum_xepsus,VIEW
+ibes,statsumu_epsint,VIEW
+ibes,statsumu_epsus,VIEW
+ibes,statsumu_xepsint,VIEW
+ibes,statsumu_xepsus,VIEW
+ibes,stop_epsint,VIEW
+ibes,stop_epsus,VIEW
+ibes,stop_xepsint,VIEW
+ibes,stop_xepsus,VIEW
+ibes,stopptg,VIEW
+ibes,stopsecd_sepint,VIEW
+ibes,stopsecd_xsepint,VIEW
+ibes,stopu_epsint,VIEW
+ibes,stopu_epsus,VIEW
+ibes,stopu_xepsint,VIEW
+ibes,stopu_xepsus,VIEW
+ibes,surpsum,VIEW
+ibes,surpsumu,VIEW
+ibes,trbc,VIEW
+tr_dealscan,borrowerbase,BASE TABLE
+tr_dealscan,chars,BASE TABLE
+tr_dealscan,company,BASE TABLE
+tr_dealscan,currfacpricing,BASE TABLE
+tr_dealscan,dealamendment,BASE TABLE
+tr_dealscan,dealpurposecomment,BASE TABLE
+tr_dealscan,dealscan,BASE TABLE
+tr_dealscan,facility,BASE TABLE
+tr_dealscan,facilityamendment,BASE TABLE
+tr_dealscan,facilitydates,BASE TABLE
+tr_dealscan,facilityguarantor,BASE TABLE
+tr_dealscan,facilitypaymentschedule,BASE TABLE
+tr_dealscan,facilityrepaymentcomment,BASE TABLE
+tr_dealscan,facilitysecurity,BASE TABLE
+tr_dealscan,facilitysponsor,BASE TABLE
+tr_dealscan,financialcovenant,BASE TABLE
+tr_dealscan,financialratios,BASE TABLE
+tr_dealscan,lendershares,BASE TABLE
+tr_dealscan,lins,BASE TABLE
+tr_dealscan,lpc_loanconnector_company_id_map,BASE TABLE
+tr_dealscan,marketsegment,BASE TABLE
+tr_dealscan,networthcovenant,BASE TABLE
+tr_dealscan,organizationtype,BASE TABLE
+tr_dealscan,package,BASE TABLE
+tr_dealscan,packageassignmentcomment,BASE TABLE
+tr_dealscan,packageprepaymentcomment,BASE TABLE
+tr_dealscan,performancepricing,BASE TABLE
+tr_dealscan,performancepricingcomments,BASE TABLE
+tr_dealscan,sublimits,BASE TABLE
+tr_dealscan,wrds_financial_covenants,BASE TABLE
+tr_dealscan,wrds_loanconnector_ids,BASE TABLE
+tr_ibes,act_epsint,BASE TABLE
+tr_ibes,act_epsus,BASE TABLE
+tr_ibes,act_xepsint,BASE TABLE
+tr_ibes,act_xepsus,BASE TABLE
+tr_ibes,actg,BASE TABLE
+tr_ibes,actgu,BASE TABLE
+tr_ibes,actpsum_epsint,BASE TABLE
+tr_ibes,actpsum_epsus,BASE TABLE
+tr_ibes,actpsum_xepsint,BASE TABLE
+tr_ibes,actpsum_xepsus,BASE TABLE
+tr_ibes,actpsumu_epsint,BASE TABLE
+tr_ibes,actpsumu_epsus,BASE TABLE
+tr_ibes,actpsumu_xepsint,BASE TABLE
+tr_ibes,actpsumu_xepsus,BASE TABLE
+tr_ibes,actu_epsint,BASE TABLE
+tr_ibes,actu_epsus,BASE TABLE
+tr_ibes,actu_xepsint,BASE TABLE
+tr_ibes,actu_xepsus,BASE TABLE
+tr_ibes,adj,BASE TABLE
+tr_ibes,adjsum,BASE TABLE
+tr_ibes,cfnsum,BASE TABLE
+tr_ibes,curr,BASE TABLE
+tr_ibes,currnew,BASE TABLE
+tr_ibes,det_epsint,BASE TABLE
+tr_ibes,det_epsus,BASE TABLE
+tr_ibes,det_xepsint,BASE TABLE
+tr_ibes,det_xepsus,BASE TABLE
+tr_ibes,detsecd_sepint,BASE TABLE
+tr_ibes,detsecd_xsepint,BASE TABLE
+tr_ibes,detu_epsint,BASE TABLE
+tr_ibes,detu_epsus,BASE TABLE
+tr_ibes,detu_xepsint,BASE TABLE
+tr_ibes,detu_xepsus,BASE TABLE
+tr_ibes,detusecd_sepint,BASE TABLE
+tr_ibes,detusecd_xsepint,BASE TABLE
+tr_ibes,eurx,BASE TABLE
+tr_ibes,exc_epsint,BASE TABLE
+tr_ibes,exc_epsus,BASE TABLE
+tr_ibes,exc_xepsint,BASE TABLE
+tr_ibes,exc_xepsus,BASE TABLE
+tr_ibes,excsecd_sepint,BASE TABLE
+tr_ibes,excsecd_xsepint,BASE TABLE
+tr_ibes,excu_epsint,BASE TABLE
+tr_ibes,excu_epsus,BASE TABLE
+tr_ibes,excu_xepsint,BASE TABLE
+tr_ibes,excu_xepsus,BASE TABLE
+tr_ibes,excusecd_sepint,BASE TABLE
+tr_ibes,excusecd_xsepint,BASE TABLE
+tr_ibes,hdxrati,BASE TABLE
+tr_ibes,hsxrat,BASE TABLE
+tr_ibes,id,BASE TABLE
+tr_ibes,idsum,BASE TABLE
+tr_ibes,nact_epsint,BASE TABLE
+tr_ibes,nact_epsus,BASE TABLE
+tr_ibes,nact_xepsint,BASE TABLE
+tr_ibes,nact_xepsus,BASE TABLE
+tr_ibes,nactg,BASE TABLE
+tr_ibes,nactgu,BASE TABLE
+tr_ibes,nactpsum_epsint,BASE TABLE
+tr_ibes,nactpsum_epsus,BASE TABLE
+tr_ibes,nactpsum_xepsint,BASE TABLE
+tr_ibes,nactpsum_xepsus,BASE TABLE
+tr_ibes,nactpsumu_epsint,BASE TABLE
+tr_ibes,nactpsumu_epsus,BASE TABLE
+tr_ibes,nactpsumu_xepsint,BASE TABLE
+tr_ibes,nactpsumu_xepsus,BASE TABLE
+tr_ibes,nactu_epsint,BASE TABLE
+tr_ibes,nactu_epsus,BASE TABLE
+tr_ibes,nactu_xepsint,BASE TABLE
+tr_ibes,nactu_xepsus,BASE TABLE
+tr_ibes,ncurr,BASE TABLE
+tr_ibes,ndet_epsint,BASE TABLE
+tr_ibes,ndet_epsus,BASE TABLE
+tr_ibes,ndet_xepsint,BASE TABLE
+tr_ibes,ndet_xepsus,BASE TABLE
+tr_ibes,ndetsecd_sepint,BASE TABLE
+tr_ibes,ndetsecd_xsepint,BASE TABLE
+tr_ibes,ndetu_epsint,BASE TABLE
+tr_ibes,ndetu_epsus,BASE TABLE
+tr_ibes,ndetu_xepsint,BASE TABLE
+tr_ibes,ndetu_xepsus,BASE TABLE
+tr_ibes,ndetusecd_sepint,BASE TABLE
+tr_ibes,ndetusecd_xsepint,BASE TABLE
+tr_ibes,newact,BASE TABLE
+tr_ibes,newactu,BASE TABLE
+tr_ibes,newnact,BASE TABLE
+tr_ibes,newnactu,BASE TABLE
+tr_ibes,nexc_epsint,BASE TABLE
+tr_ibes,nexc_epsus,BASE TABLE
+tr_ibes,nexc_xepsint,BASE TABLE
+tr_ibes,nexc_xepsus,BASE TABLE
+tr_ibes,nexcsecd_sepint,BASE TABLE
+tr_ibes,nexcsecd_xsepint,BASE TABLE
+tr_ibes,nexcu_epsint,BASE TABLE
+tr_ibes,nexcu_epsus,BASE TABLE
+tr_ibes,nexcu_xepsint,BASE TABLE
+tr_ibes,nexcu_xepsus,BASE TABLE
+tr_ibes,nexcusecd_sepint,BASE TABLE
+tr_ibes,nexcusecd_xsepint,BASE TABLE
+tr_ibes,nptgdet,BASE TABLE
+tr_ibes,nptgdetu,BASE TABLE
+tr_ibes,nptgsum,BASE TABLE
+tr_ibes,nptgsumu,BASE TABLE
+tr_ibes,nract_epsint,BASE TABLE
+tr_ibes,nract_epsus,BASE TABLE
+tr_ibes,nract_xepsint,BASE TABLE
+tr_ibes,nract_xepsus,BASE TABLE
+tr_ibes,nractu_epsint,BASE TABLE
+tr_ibes,nractu_epsus,BASE TABLE
+tr_ibes,nractu_xepsint,BASE TABLE
+tr_ibes,nractu_xepsus,BASE TABLE
+tr_ibes,nsecdssum,BASE TABLE
+tr_ibes,nsecdssumu,BASE TABLE
+tr_ibes,nstatsum_epsint,BASE TABLE
+tr_ibes,nstatsum_epsus,BASE TABLE
+tr_ibes,nstatsum_xepsint,BASE TABLE
+tr_ibes,nstatsum_xepsus,BASE TABLE
+tr_ibes,nstatsumu_epsint,BASE TABLE
+tr_ibes,nstatsumu_epsus,BASE TABLE
+tr_ibes,nstatsumu_xepsint,BASE TABLE
+tr_ibes,nstatsumu_xepsus,BASE TABLE
+tr_ibes,nsurpsum,BASE TABLE
+tr_ibes,nsurpsumu,BASE TABLE
+tr_ibes,pansum,BASE TABLE
+tr_ibes,ptgdet,BASE TABLE
+tr_ibes,ptgdetu,BASE TABLE
+tr_ibes,ptgsum,BASE TABLE
+tr_ibes,ptgsumu,BASE TABLE
+tr_ibes,ract_epsint,BASE TABLE
+tr_ibes,ract_epsus,BASE TABLE
+tr_ibes,ract_xepsint,BASE TABLE
+tr_ibes,ract_xepsus,BASE TABLE
+tr_ibes,ractu_epsint,BASE TABLE
+tr_ibes,ractu_epsus,BASE TABLE
+tr_ibes,ractu_xepsint,BASE TABLE
+tr_ibes,ractu_xepsus,BASE TABLE
+tr_ibes,recddet,BASE TABLE
+tr_ibes,recdid,BASE TABLE
+tr_ibes,recdidsum,BASE TABLE
+tr_ibes,recdstp,BASE TABLE
+tr_ibes,recdsum,BASE TABLE
+tr_ibes,secdrevm,BASE TABLE
+tr_ibes,secdssum,BASE TABLE
+tr_ibes,secdssumu,BASE TABLE
+tr_ibes,statsum_epsint,BASE TABLE
+tr_ibes,statsum_epsus,BASE TABLE
+tr_ibes,statsum_xepsint,BASE TABLE
+tr_ibes,statsum_xepsus,BASE TABLE
+tr_ibes,statsumu_epsint,BASE TABLE
+tr_ibes,statsumu_epsus,BASE TABLE
+tr_ibes,statsumu_xepsint,BASE TABLE
+tr_ibes,statsumu_xepsus,BASE TABLE
+tr_ibes,stop_epsint,BASE TABLE
+tr_ibes,stop_epsus,BASE TABLE
+tr_ibes,stop_xepsint,BASE TABLE
+tr_ibes,stop_xepsus,BASE TABLE
+tr_ibes,stopptg,BASE TABLE
+tr_ibes,stopsecd_sepint,BASE TABLE
+tr_ibes,stopsecd_xsepint,BASE TABLE
+tr_ibes,stopu_epsint,BASE TABLE
+tr_ibes,stopu_epsus,BASE TABLE
+tr_ibes,stopu_xepsint,BASE TABLE
+tr_ibes,stopu_xepsus,BASE TABLE
+tr_ibes,surpsum,BASE TABLE
+tr_ibes,surpsumu,BASE TABLE
+tr_ibes,trbc,BASE TABLE
+tr_sdc_ni,wrds_ni_details,BASE TABLE
+tr_sdc_ni,wrds_ni_events,BASE TABLE
+tr_sdc_ni,wrds_ni_managers,BASE TABLE
+tr_sdc_ni,wrds_ni_related,BASE TABLE
+tr_sdc_ni,wrds_ni_sharehlds,BASE TABLE

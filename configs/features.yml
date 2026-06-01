@@ -1,0 +1,15 @@
+debt_buckets_months: [6, 12, 24, 36, 60, 84, 120]
+normalizations: ["total_debt", "enterprise_value", "market_cap", "assets"]
+refi_pressure_inputs:
+  - maturity_wall_24m
+  - maturity_hhi
+  - floating_rate_share
+  - revolver_share
+  - covenant_proxy
+  - cash_to_assets
+  - interest_coverage
+  - net_debt_to_ebitda
+  - issuance_access
+  - analyst_coverage
+  - credit_state
+

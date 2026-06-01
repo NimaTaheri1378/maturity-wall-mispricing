@@ -1,0 +1,31 @@
+[project]
+name = "maturity-wall-mispricing"
+version = "0.1.0"
+description = "Point-in-time maturity wall and refinancing pressure asset-pricing pipeline."
+requires-python = ">=3.10"
+dependencies = [
+  "wrds",
+  "pandas",
+  "numpy",
+  "pyarrow",
+  "pyyaml",
+  "scipy",
+  "statsmodels",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "plotly",
+  "lightgbm",
+  "optuna",
+  "shap",
+  "torch",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "scripts"]
+
