@@ -15,7 +15,7 @@ The broad refinancing-pressure composite is noisy, but maturity concentration is
 | HHI tightening net annual return | 8.29% |
 | HHI ex-microcap FF5+UMD alpha t-stat | 2.50 |
 
-![Strengthened cumulative returns](../figures/paper/strengthened_cumulative_returns.png)
+![Strengthened cumulative returns](assets/strengthened_cumulative_returns.png)
 
 ## What The Pipeline Builds
 
@@ -24,4 +24,3 @@ The broad refinancing-pressure composite is noisy, but maturity concentration is
 - Recruiter-facing tables, figures, a one-pager, and a demo deck.
 
 The source code, SQL templates, derived tables, and figure outputs are included. Licensed WRDS input files and local credentials are excluded.
-
